@@ -26,10 +26,10 @@
             
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <a href="https://github.com/mangelhc" target="_blank">Miguel Angel Herrera</a>,
+                <a href="https://github.com/mangelhc" target="_blank" rel="noopener noreferrer">Miguel Angel Herrera</a>,
               </span>
               <span class="author-block">
-                <a href="#" target="_blank">Mario Linares-Vásquez</a>
+                Mario Linares-Vásquez
               </span>
             </div>
 
@@ -40,15 +40,21 @@
             <div class="column has-text-centered">
               <div class="publication-links">
                 <span class="link-block">
-                  <a href="static/pdfs/paper.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                    <span>Paper</span>
+                  <span class="button is-normal is-rounded is-pending" aria-disabled="true" title="The paper is currently pending upload">
+                    <span class="icon"><i class="fas fa-clock"></i></span>
+                    <span>Paper (Pending Upload)</span>
+                  </span>
+                </span>
+                <span class="link-block">
+                  <a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code</span>
                   </a>
                 </span>
                 <span class="link-block">
-                  <a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="fab fa-github"></i></span>
-                    <span>Code & Datasets</span>
+                  <a href="https://doi.org/10.5281/zenodo.23269278" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-database"></i></span>
+                    <span>Dataset (Zenodo)</span>
                   </a>
                 </span>
               </div>
@@ -98,7 +104,7 @@
       <h2 class="title is-3 has-text-centered mb-6">The KEPLER Data Factory Subsystems</h2>
       
       <div class="box p-5 mb-5">
-        <h4 class="title is-4 has-text-info"><i class="fas fa-database"></i> Data collector (DC)</h4>
+        <h4 class="title is-4 has-text-info"><i class="fas fa-database"></i> Data Collector (DC)</h4>
         <div class="content">
           <p>
             The pipeline orchestrator reads a parameterized specification configuration file to establish a centralized scenario profile:
@@ -112,7 +118,7 @@
       </div>
 
       <div class="box p-5 mb-5">
-        <h4 class="title is-4 has-text-primary"><i class="fas fa-calculator"></i> Physics engine (PE)</h4>
+        <h4 class="title is-4 has-text-primary"><i class="fas fa-calculator"></i> Physics Engine (PE)</h4>
         <div class="content">
           <p>
             Operating as the high-fidelity Physical Simulation Layer, this module propagates orbital segments over a discretized horizon step sequence to evaluate exact visibility intervals:
@@ -125,7 +131,7 @@
       </div>
 
       <div class="box p-5 mb-5">
-        <h4 class="title is-4 has-text-warning"><i class="fas fa-brain"></i> Request generator</h4>
+        <h4 class="title is-4 has-text-warning"><i class="fas fa-brain"></i> Request Generator (RG)</h4>
         <div class="content">
           <p>
             Operating as the Mission Strategy Layer, this component interfaces with localized inference models to bridge the semantic domain gap:

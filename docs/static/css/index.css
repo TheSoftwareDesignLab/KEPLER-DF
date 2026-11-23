@@ -731,6 +731,30 @@ a:focus {
   outline-offset: 2px;
 }
 
+/* Pending / disabled publication badge */
+.button.is-pending {
+  background: var(--background-accent) !important;
+  color: var(--text-secondary) !important;
+  border: 1px dashed var(--border-color) !important;
+  box-shadow: none !important;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.button.is-pending:hover {
+  transform: none;
+  box-shadow: none !important;
+}
+
+.is-fullheight-card {
+  height: 100%;
+}
+
+#json-prompt {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
 
 /* Print styles */
 @media print {

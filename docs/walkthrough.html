@@ -7,13 +7,13 @@
   <title>Dataset Walkthrough - KEPLER Data Factory</title>
   
   <link rel="icon" type="image/x-icon" href="static/images/37353160.ico">
+  <link rel="apple-touch-icon" href="static/images/37353160.ico">
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
   <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="static/js/bulma-carousel.min.js"></script>
 </head>
 <body>
@@ -25,14 +25,14 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <h1 class="title is-1 publication-title">KEPLER Data Factory (KDF)</h1>
-            <p class="subtitle is-4">Dynamic Pipeline Trace Analysis & Scenario Synthesis</p>
+            <p class="subtitle is-4">Dynamic Pipeline Trace Analysis &amp; Scenario Synthesis</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MENÚ DE NAVEGACIÓN -->
+  <!-- Navigation tabs -->
   <div class="container is-max-desktop">
     <div class="tabs is-centered is-toggle is-toggle-rounded mt-4 mb-6">
       <ul>
@@ -51,10 +51,10 @@
       </ul>
     </div>
 
-    <!-- SELECTOR DINÁMICO DE DATASETS -->
+    <!-- Dataset selector -->
     <div class="box has-background-light mb-6">
       <div class="field is-horizontal">
-        <div class="field-label is-normal"><label class="label">Select Dataset:</label></div>
+        <div class="field-label is-normal"><label class="label" for="dataset-selector">Select Dataset:</label></div>
         <div class="field-body">
           <div class="select is-fullwidth">
             <select id="dataset-selector" onchange="loadDataset(this.value)">
@@ -72,7 +72,7 @@
 
   <section class="section has-background-white-bis py-5">
     <div class="container is-max-desktop">
-      <h3 class="title is-4 has-text-centered"><i class="fas fa-sliders-h"></i> Dataset Synthesis & Active Simulation Context</h3>
+      <h3 class="title is-4 has-text-centered"><i class="fas fa-sliders-h"></i> Dataset Synthesis &amp; Active Simulation Context</h3>
       <div class="content">
         <p class="has-text-centered mb-4">
           The integrated pipeline execution visualized below streamlines the development and validation of constellation tasking solutions by connecting deterministic orbital physics with semantic text generation to reconcile operational bounds and strategic mission objectives.
@@ -81,12 +81,19 @@
         <div class="box has-background-white mb-4">
           <div class="columns is-multiline">
             <div class="column is-6">
-              <p><strong>Dataset Identifier:</strong>
-                <a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF/tree/main/data" 
-                   target="_blank" 
+              <p><strong>Dataset (Zenodo DOI):</strong>
+                <a href="https://doi.org/10.5281/zenodo.23269278"
+                   target="_blank"
+                   rel="noopener noreferrer"
                    class="has-text-link is-underlined">
-                   <i class="fas fa-external-link-alt is-size-7"></i> View Repository Data
+                   <i class="fas fa-external-link-alt is-size-7"></i> 10.5281/zenodo.23269278
                 </a>
+                <small class="has-text-grey">
+                  (<a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF/tree/main/data"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="has-text-link is-underlined">GitHub mirror</a>)
+                </small>
               </p>
               <p><strong>Active Fleet Nodes (N<sub>sat</sub>):</strong> 5 Spacecraft entities (Weather Group Pool)</p>
               <p><strong>Ground Station Assets (N<sub>gs</sub>):</strong> 2 Operational Segment Downlinks</p>
@@ -103,8 +110,8 @@
 
         <div class="columns is-multiline">
           <div class="column is-6">
-            <div class="card p-4 h-100">
-              <h5 class="title is-6"><i class="fas fa-microchip"></i> Sensor Capabilities & Generation Rates</h5>
+            <div class="card p-4 is-fullheight-card">
+              <h5 class="title is-6"><i class="fas fa-microchip"></i> Sensor Capabilities &amp; Generation Rates</h5>
               <p class="is-size-7 mb-3">Probabilistic assignment of payload characteristics dictating the Physical Simulation Layer constraints.</p>
               <table class="table is-narrow is-striped is-fullwidth is-size-7">
                 <thead><tr><th>Sensor Pool</th><th>Weight</th><th>Data Rate (R<sub>gen</sub>)</th><th>Max Look Angle</th></tr></thead>
@@ -119,13 +126,14 @@
             </div>
           </div>
           <div class="column is-6">
-            <div class="card p-4 h-100">
+            <div class="card p-4 is-fullheight-card">
               <h5 class="title is-6"><i class="fas fa-hdd"></i> Hardware Payload Storage Profiles</h5>
               <p class="is-size-7 mb-2">Solid-state recorder onboard data capacities allocated from the configuration specification to provide planning algorithms with strict data management criteria:</p>
               <div class="tags">
                 <span class="tag is-dark">32,000 MB (Low Buffer)</span>
                 <span class="tag is-dark">128,000 MB (Standard Payload Buffer)</span>
                 <span class="tag is-dark">512,000 MB (High Performance Buffer)</span>
+                <span class="tag is-dark">1,024,000 MB (Extended Payload Buffer)</span>
               </div>
             </div>
           </div>
@@ -137,7 +145,7 @@
   <section class="section pt-4">
     <div class="container is-max-desktop">
       <div class="card mb-5">
-        <header class="card-header bg-dark"><p class="card-header-title has-text-white"><span class="tag is-info mr-2">1</span> Component: Data Collector (DC)</p></header>
+        <header class="card-header has-background-dark"><p class="card-header-title has-text-white"><span class="tag is-info mr-2">1</span> Component: Data Collector (DC)</p></header>
         <div class="card-content">
           <div class="content">
             <p>
@@ -146,17 +154,17 @@
           </div>
           <div class="columns"><div class="column is-12"><table class="table is-bordered is-striped is-narrow is-fullwidth">
             <thead><tr><th colspan="4" class="has-background-link-light">Active Constellation Satellites Fleet Context</th></tr><tr><th>Spacecraft Designation</th><th>Onboard Sensors</th><th>Downlink Bands</th><th>Memory Threshold</th></tr></thead>
-            <tbody id="dc-satellites-body"><tr><td colspan="4" class="has-text-centered has-text-muted">Loading satellite configuration profiles...</td></tr></tbody>
+            <tbody id="dc-satellites-body"><tr><td colspan="4" class="has-text-centered has-text-grey">Loading satellite configuration profiles...</td></tr></tbody>
           </table></div></div>
           <div class="columns">
-            <div class="column is-5"><table class="table is-bordered is-striped is-narrow is-fullwidth"><thead><tr><th class="has-background-primary-light">Ground Station Segment Networks</th></tr></thead><tbody><tr><td><ul id="dc-gs-list" style="margin-left:0; list-style:none; padding-left:0;"><li>Loading ground segment locations...</li></ul></td></tr></tbody></table></div>
-            <div class="column is-8"><div class="table-container" style="max-height: 300px; overflow-y: auto;"><table class="table is-bordered is-striped is-narrow is-fullwidth"><thead style="position: sticky; top: 0; background: white; z-index: 1;"><tr><th colspan="4" class="has-background-primary-light">Generated Scenario Tasks Parameters</th></tr><tr><th>Task ID</th><th>Region Tag</th><th>Priority</th><th>Requirements</th></tr></thead><tbody id="dc-tasks-body"><tr><td colspan="4" class="has-text-centered has-text-muted">Loading scenario planning criteria...</td></tr></tbody></table></div></div>
+            <div class="column is-4"><table class="table is-bordered is-striped is-narrow is-fullwidth"><thead><tr><th class="has-background-primary-light">Ground Station Segment Networks</th></tr></thead><tbody><tr><td><ul id="dc-gs-list" style="margin-left:0; list-style:none; padding-left:0;"><li class="has-text-grey">Loading ground segment locations...</li></ul></td></tr></tbody></table></div>
+            <div class="column is-8"><div class="table-container" style="max-height: 300px; overflow-y: auto;"><table class="table is-bordered is-striped is-narrow is-fullwidth"><thead style="position: sticky; top: 0; background: white; z-index: 1;"><tr><th colspan="4" class="has-background-primary-light">Generated Scenario Tasks Parameters</th></tr><tr><th>Task ID</th><th>Region Tag</th><th>Priority</th><th>Requirements</th></tr></thead><tbody id="dc-tasks-body"><tr><td colspan="4" class="has-text-centered has-text-grey">Loading scenario planning criteria...</td></tr></tbody></table></div></div>
           </div>
         </div>
       </div>
 
       <div class="card mb-5">
-        <header class="card-header bg-dark"><p class="card-header-title has-text-white"><span class="tag is-primary mr-2">2</span> Component: Physics Engine (PE)</p></header>
+        <header class="card-header has-background-dark"><p class="card-header-title has-text-white"><span class="tag is-primary mr-2">2</span> Component: Physics Engine (PE)</p></header>
         <div class="card-content">
           <div class="content">
             <p>
@@ -168,7 +176,7 @@
               <thead class="has-background-grey-lighter" style="position: sticky; top: 0; background: white; z-index: 1;">
                 <tr><th>Window Type</th><th>Associated Entity / Target Cluster</th><th>Payload Parameter</th><th>Start Interval (UTC)</th><th>End Interval (UTC)</th><th>Data Volume</th></tr>
               </thead>
-              <tbody id="pe-table-body"><tr><td colspan="6" class="has-text-centered has-text-muted">Calculating geometric contact windows...</td></tr></tbody>
+              <tbody id="pe-table-body"><tr><td colspan="6" class="has-text-centered has-text-grey">Calculating geometric contact windows...</td></tr></tbody>
             </table>
             <p class="is-size-7 has-text-centered mt-2 has-text-grey">Note: The table above displays a subset of the first 15 computed pass windows for brevity.</p>
           </div>
@@ -176,21 +184,36 @@
       </div>
 
       <div class="card mb-5">
-        <header class="card-header bg-dark"><p class="card-header-title has-text-white"><span class="tag is-warning mr-2">3</span> Component: Request Generator (RG) & Validation</p></header>
+        <header class="card-header has-background-dark"><p class="card-header-title has-text-white"><span class="tag is-warning mr-2">3</span> Component: Request Generator (RG) &amp; Validation</p></header>
         <div class="card-content">
           <div class="content">
             <p>
               The Request Generator (RG) acts as the mission strategy layer, prompting an LLM with reverse-geocoded coordinates and relative planning horizons to synthesize natural language operational requests. To ensure strict operational fidelity, an automated evaluation pipeline converts the generated text into semantic embeddings to perform validation checks against the physical simulation's geometric ground truth.
             </p>
           </div>
+          <div class="field is-horizontal is-align-items-center mb-4">
+            <div class="field-label is-small" style="flex-grow: 0; white-space: nowrap;">
+              <label class="label" for="rg-task-selector">Inspect Task:</label>
+            </div>
+            <div class="field-body">
+              <div class="field">
+                <div class="control">
+                  <div class="select is-small is-fullwidth">
+                    <select id="rg-task-selector" aria-label="Select task to inspect" onchange="renderPromptTask(Number(this.value))"></select>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
           <div class="columns">
             <div class="column is-5"><h6><strong>Enriched Prompt Ground-Truth Context</strong></h6><pre class="is-size-7 box has-background-white-bis"><code id="json-prompt">Retrieving semantic validation categories...</code></pre></div>
-            <div class="column is-7"><h6><strong>Generated Natural Language Operational Request</strong></h6><div class="box has-background-warning-light"><p id="nl-request" class="is-italic font-weight-semibold">Generating natural language request expression...</p></div></div>
+            <div class="column is-7"><h6><strong>Generated Natural Language Operational Request</strong></h6><div class="box has-background-warning-light"><p id="nl-request" class="is-italic has-text-weight-semibold">Generating natural language request expression...</p></div></div>
           </div>
           <h6><strong>Linguistic Alignment Performance</strong></h6>
-          <p class="is-size-7 mb-3">
+          <p class="is-size-7 mb-2">
             Validation via cosine similarity vector comparisons against reference control vocabularies (sensor types, priority tiers, planning days, and diurnal blocks):
           </p>
+          <p id="rg-scenario-summary" class="is-size-7 has-text-grey mb-3"></p>
           <nav class="level box has-background-white-bis">
             <div class="level-item has-text-centered"><div><p class="heading">Sensor Mapping</p><p class="title is-4"><span id="match-sensor" class="tag">--</span></p></div></div>
             <div class="level-item has-text-centered"><div><p class="heading">Priority Classification</p><p class="title is-4"><span id="match-priority" class="tag">--</span></p></div></div>
@@ -206,17 +229,17 @@
     <div class="hero-body">
       <div class="container">
         <h2 class="title is-3 has-text-centered">Evaluation and Visualizations</h2>
-        <p class="subtitle is-5 has-text-centered has-text-muted mb-5">
+        <p class="subtitle is-5 has-text-centered has-text-grey mb-5">
           Dynamic communication and imaging tracking windows generated during the initial 24 hours of the active constellation simulation scenario. Visualizations are represented as Google Earth projects rendered from calculated spatial-temporal window segments.
         </p>
         <div class="columns is-centered">
           <div class="column is-9">
-            <div id="video-carousel" class="carousel results-carousel"></div>
+            <div id="video-carousel-mount"></div>
           </div>
         </div>
       </div>
-      <p class="subtitle is-6 has-text-centered has-text-muted mb-5">
-          This is the result of exporting to KML and rendering in Google Earth Pro. The videos above are generated from the KML files for each satellite and ground station. Used code can be find in the <a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF/blob/main/utilities/export_to_kml.py" target="_blank" class="has-text-link is-underlined"><i class="fas fa-external-link-alt is-size-7"></i> export_to_kml.py</a> script.
+      <p class="subtitle is-6 has-text-centered has-text-grey mb-5">
+          This is the result of exporting to KML and rendering in Google Earth Pro. The videos above are generated from the KML files for each satellite and ground station. The KML export code can be found in the <a href="https://github.com/TheSoftwareDesignLab/KEPLER-DF/blob/main/utilities/export_to_kml.py" target="_blank" rel="noopener noreferrer" class="has-text-link is-underlined"><i class="fas fa-external-link-alt is-size-7"></i> export_to_kml.py</a> script.
         </p>
     </div>
   </section>
@@ -227,175 +250,358 @@
   </main>
 
   <script>
+    let activeLoadToken = 0;
+    let currentPromptTasks = [];
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatRegion(tag) {
+      if (!tag) return 'N/A';
+      return String(tag)
+        .replace(/_/g, ' ')
+        .replace(/\b\w/g, c => c.toUpperCase());
+    }
+
+    async function fetchJsonStrict(url) {
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status} loading ${url}`);
+      }
+      return response.json();
+    }
+
+    function renderPromptTask(index) {
+      const task = currentPromptTasks[index];
+      const jsonPromptEl = document.getElementById('json-prompt');
+      const nlRequestEl = document.getElementById('nl-request');
+
+      const applyTag = (id, match) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (match === true || match === 'true') {
+          el.textContent = 'VALID';
+          el.className = 'tag is-success is-light has-text-weight-bold';
+        } else if (match === false || match === 'false') {
+          el.textContent = 'INVALID';
+          el.className = 'tag is-danger is-light has-text-weight-bold';
+        } else {
+          el.textContent = '--';
+          el.className = 'tag';
+        }
+      };
+
+      if (!task) {
+        if (jsonPromptEl) jsonPromptEl.textContent = 'No task validation data available.';
+        if (nlRequestEl) nlRequestEl.textContent = 'No generated natural language request available.';
+        applyTag('match-sensor', null);
+        applyTag('match-priority', null);
+        applyTag('match-day', null);
+        applyTag('match-hour', null);
+        return;
+      }
+
+      const gt = task.ground_truth || {};
+      if (jsonPromptEl) {
+        jsonPromptEl.textContent = JSON.stringify({
+          task_id: task.task_id || 'N/A',
+          expected_sensor: gt.expected_sensor || 'N/A',
+          expected_priority: gt.expected_priority || 'N/A',
+          expected_temporal_day: gt.expected_day || 'N/A',
+          expected_temporal_hour: gt.expected_hour || 'N/A'
+        }, null, 2);
+      }
+
+      if (nlRequestEl) {
+        const outputText = task.generated_output || task.response;
+        nlRequestEl.textContent = outputText ? `"${outputText}"` : 'No request string found.';
+      }
+
+      const v = task.validation || {};
+      applyTag('match-sensor', v.sensor_match);
+      applyTag('match-priority', v.priority_match);
+      applyTag('match-day', v.day_match);
+      applyTag('match-hour', v.hour_match);
+    }
+
     function loadDataset(scenarioId) {
+      const token = ++activeLoadToken;
       const basePath = `static/${scenarioId}/`;
       const videoNum = scenarioId.replace('scenario', '');
       const videoPath = `static/videos${videoNum}/`;
-      
+
+      const carouselMount = document.getElementById('video-carousel-mount');
+      if (carouselMount) {
+        carouselMount.querySelectorAll('video').forEach(v => {
+          try { v.pause(); } catch (_) {}
+        });
+        carouselMount.innerHTML = '<p class="has-text-centered has-text-grey">Loading visualization videos...</p>';
+      }
+
       const urls = [
-        fetch(`${basePath}scenario_report.json`).then(r => r.ok ? r.json() : {}),
-        fetch(`${basePath}physics_passes_report.json`).then(r => r.ok ? r.json() : {}),
-        fetch(`${basePath}ollama_prompts_combined.json`).then(r => r.ok ? r.json() : {})
+        fetchJsonStrict(`${basePath}scenario_report.json`),
+        fetchJsonStrict(`${basePath}physics_passes_report.json`),
+        fetchJsonStrict(`${basePath}ollama_prompts_combined.json`)
       ];
 
-      Promise.all(urls).then(([scenario, physics, prompts]) => {
-          
-          try {
-            const satellites = scenario.satellites || [];
-            const groundStations = scenario.ground_stations || [];
-            const tasks = scenario.targets || [];
+      Promise.all(urls)
+        .then(([scenario, physics, prompts]) => {
+          if (token !== activeLoadToken) return;
 
+          const satellites = Array.isArray(scenario.satellites) ? scenario.satellites : [];
+          const groundStations = Array.isArray(scenario.ground_stations) ? scenario.ground_stations : [];
+          const tasks = Array.isArray(scenario.targets) ? scenario.targets : [];
+
+          const satById = new Map(satellites.map(s => [String(s.norad_id), s]));
+          const gsById = new Map(groundStations.map(g => [String(g.id), g]));
+          const taskById = new Map(tasks.map(t => [String(t.task_id), t]));
+
+          try {
             const satBody = document.getElementById('dc-satellites-body');
-            if (satBody && satellites.length > 0) {
-              satBody.innerHTML = satellites.map(sat => `
-                <tr>
-                  <td><strong>${sat.name || 'METOP-B'}</strong> <small class="has-text-grey">(NORAD: ${sat.norad_id || 'N/A'})</small></td>
-                  <td><span class="is-size-7">${Array.isArray(sat.assigned_sensors) ? sat.assigned_sensors.join(', ') : 'N/A'}</span></td>
-                  <td><span class="tag is-info is-light">${sat.assigned_band || 'S'}-band</span></td>
-                  <td><span class="is-family-code is-size-7">${sat.ssr_capacity_mb ? sat.ssr_capacity_mb.toLocaleString() + ' MB' : 'N/A'}</span></td>
-                </tr>`).join('');
+            if (satBody) {
+              if (satellites.length > 0) {
+                satBody.innerHTML = satellites.map(sat => {
+                  const name = escapeHtml(sat.name || 'Unknown Satellite');
+                  const norad = escapeHtml(sat.norad_id ?? 'N/A');
+                  const sensors = Array.isArray(sat.assigned_sensors) && sat.assigned_sensors.length > 0
+                    ? escapeHtml(sat.assigned_sensors.join(', '))
+                    : 'N/A';
+                  const bandLabel = sat.assigned_band ? `${escapeHtml(sat.assigned_band)}-band` : 'N/A';
+                  const ssr = typeof sat.ssr_capacity_mb === 'number'
+                    ? `${sat.ssr_capacity_mb.toLocaleString()} MB`
+                    : 'N/A';
+                  return `
+                    <tr>
+                      <td><strong>${name}</strong> <small class="has-text-grey">(NORAD: ${norad})</small></td>
+                      <td><span class="is-size-7">${sensors}</span></td>
+                      <td><span class="tag is-info is-light">${bandLabel}</span></td>
+                      <td><span class="is-family-code is-size-7">${escapeHtml(ssr)}</span></td>
+                    </tr>`;
+                }).join('');
+              } else {
+                satBody.innerHTML = '<tr><td colspan="4" class="has-text-centered has-text-grey">No satellite data available for this scenario.</td></tr>';
+              }
             }
 
             const gsListEl = document.getElementById('dc-gs-list');
-            if (gsListEl && groundStations.length > 0) {
-              gsListEl.innerHTML = groundStations.map(gs => {
-                const name = (gs.ground_station_id || gs.name || 'GS').replace(/_/g, ' ').toUpperCase();
-                return `<li><i class="fas fa-satellite-dish has-text-info mr-2"></i><strong>${name}</strong></li>`;
-              }).join('');
+            if (gsListEl) {
+              if (groundStations.length > 0) {
+                gsListEl.innerHTML = groundStations.map(gs => {
+                  const label = gs.name || (gs.id ? gs.id.replace(/_/g, ' ').toUpperCase() : 'Ground Station');
+                  const bands = Array.isArray(gs.bands_supported) && gs.bands_supported.length > 0
+                    ? `<span class="tag is-info is-light is-small ml-2">${escapeHtml(gs.bands_supported.join(' / '))}</span>`
+                    : '';
+                  return `<li class="mb-2"><i class="fas fa-satellite-dish has-text-info mr-2"></i><strong>${escapeHtml(label)}</strong>${bands}</li>`;
+                }).join('');
+              } else {
+                gsListEl.innerHTML = '<li class="has-text-grey">No ground station data available.</li>';
+              }
             }
 
             const tasksBody = document.getElementById('dc-tasks-body');
-            if (tasksBody && tasks.length > 0) {
-              tasksBody.innerHTML = tasks.map(t => {
-                const reqs = Array.isArray(t.sensor_requirements) ? t.sensor_requirements.join(', ') : "N/A";
-                const region = t.region_tag ? t.region_tag.charAt(0).toUpperCase() + t.region_tag.slice(1) : "N/A";
-                return `
-                  <tr>
-                    <td class="is-family-code is-size-7"><strong>${t.task_id || 'N/A'}</strong></td>
-                    <td><span class="tag is-light is-link">${region}</span></td>
-                    <td><span class="tag is-light is-warning">Priority ${t.priority !== undefined ? t.priority : 'N/A'}</span></td>
-                    <td><span class="is-size-7">${reqs}</span></td>
-                  </tr>`;
-              }).join('');
+            if (tasksBody) {
+              if (tasks.length > 0) {
+                tasksBody.innerHTML = tasks.map(t => {
+                  const reqs = Array.isArray(t.sensor_requirements) && t.sensor_requirements.length > 0
+                    ? t.sensor_requirements.join(', ')
+                    : 'N/A';
+                  const region = formatRegion(t.region_tag);
+                  const priority = t.priority !== undefined && t.priority !== null ? `Priority ${t.priority}` : 'N/A';
+                  return `
+                    <tr>
+                      <td class="is-family-code is-size-7"><strong>${escapeHtml(t.task_id || 'N/A')}</strong></td>
+                      <td><span class="tag is-light is-link">${escapeHtml(region)}</span></td>
+                      <td><span class="tag is-light is-warning">${escapeHtml(priority)}</span></td>
+                      <td><span class="is-size-7">${escapeHtml(reqs)}</span></td>
+                    </tr>`;
+                }).join('');
+              } else {
+                tasksBody.innerHTML = '<tr><td colspan="4" class="has-text-centered has-text-grey">No target tasks available for this scenario.</td></tr>';
+              }
             }
           } catch (e) { console.error('Error DC:', e); }
 
           try {
-            let infraArray = physics.infrastructure_passes || [];
-            let targetArray = physics.target_passes || [];
-            let combinedPasses = [];
-            
-            let maxLen = Math.max(infraArray.length, targetArray.length);
+            const infraArray = Array.isArray(physics.infrastructure_passes) ? physics.infrastructure_passes : [];
+            const targetArray = Array.isArray(physics.target_passes) ? physics.target_passes : [];
+            const combinedPasses = [];
+
+            const maxLen = Math.max(infraArray.length, targetArray.length);
             for (let i = 0; i < maxLen; i++) {
-              if (infraArray[i]) combinedPasses.push({...infraArray[i], _isComms: true});
-              if (targetArray[i]) combinedPasses.push({...targetArray[i], _isComms: false});
+              if (infraArray[i]) combinedPasses.push({ ...infraArray[i], _isComms: true });
+              if (targetArray[i]) combinedPasses.push({ ...targetArray[i], _isComms: false });
             }
 
             const tableBody = document.getElementById('pe-table-body');
-            if (tableBody && combinedPasses.length > 0) {
-              tableBody.innerHTML = combinedPasses.slice(0, 15).map(p => {
-                const isComms = p._isComms || p.ground_station_id;
-                const tagClass = isComms ? 'is-success' : 'is-link';
-                const targetEntity = String(p.ground_station_id || p.target_id || p.task_id || 'Pass').replace(/_/g, ' ').toUpperCase();
-                const payloadParam = isComms ? 'RF Downlink Array' : (p.sensor_requirements ? p.sensor_requirements.join(', ') : 'VIS/TIR');
-                const mbVal = isComms ? (p.estimated_transmission_capacity_mb || 0) : (p.estimated_onboard_data_generation_mb || 0);
-                
-                return `
-                  <tr>
-                    <td><span class="tag ${tagClass} is-light">${isComms ? 'Downlink' : 'Capture'}</span></td>
-                    <td><strong>${targetEntity}</strong> <small class="has-text-grey">(Sat: ${p.satellite_id})</small></td>
-                    <td>${payloadParam}</td>
-                    <td class="is-family-code is-size-7">${p.aos_utc || p.imaging_start_utc || 'N/A'}</td>
-                    <td class="is-family-code is-size-7">${p.los_utc || p.imaging_end_utc || 'N/A'}</td>
-                    <td><span class="tag is-white has-text-weight-bold has-text-link">${parseFloat(mbVal).toLocaleString()} MB</span></td>
-                  </tr>`;
-              }).join('');
+            if (tableBody) {
+              if (combinedPasses.length > 0) {
+                tableBody.innerHTML = combinedPasses.slice(0, 15).map(p => {
+                  const isComms = Boolean(p._isComms || p.ground_station_id);
+                  const tagClass = isComms ? 'is-success' : 'is-link';
+                  const sat = satById.get(String(p.satellite_id));
+                  const satLabel = sat && sat.name ? `${sat.name} (${p.satellite_id})` : (p.satellite_id ?? 'N/A');
+
+                  let targetEntity = 'Pass';
+                  let payloadParam = 'N/A';
+                  let startUtc = 'N/A';
+                  let endUtc = 'N/A';
+
+                  if (isComms) {
+                    const gs = gsById.get(String(p.ground_station_id));
+                    targetEntity = gs && gs.name
+                      ? gs.name
+                      : String(p.ground_station_id || 'Ground Station').replace(/_/g, ' ').toUpperCase();
+                    payloadParam = sat && sat.assigned_band ? `${sat.assigned_band}-band RF Downlink` : 'RF Downlink';
+                    startUtc = p.aos_utc || 'N/A';
+                    endUtc = p.los_utc || 'N/A';
+                  } else {
+                    const task = taskById.get(String(p.task_id));
+                    targetEntity = String(p.task_id || p.target_id || 'Task');
+                    if (Array.isArray(p.sensor_requirements) && p.sensor_requirements.length > 0) {
+                      payloadParam = p.sensor_requirements.join(', ');
+                    } else if (task && Array.isArray(task.sensor_requirements) && task.sensor_requirements.length > 0) {
+                      payloadParam = task.sensor_requirements.join(', ');
+                    }
+                    startUtc = p.imaging_start_utc || p.aos_utc || 'N/A';
+                    endUtc = p.imaging_end_utc || p.los_utc || 'N/A';
+                  }
+
+                  const mbVal = isComms ? (p.estimated_transmission_capacity_mb ?? 0) : (p.estimated_onboard_data_generation_mb ?? 0);
+
+                  return `
+                    <tr>
+                      <td><span class="tag ${tagClass} is-light">${isComms ? 'Downlink' : 'Capture'}</span></td>
+                      <td><strong>${escapeHtml(targetEntity)}</strong> <small class="has-text-grey">(Sat: ${escapeHtml(satLabel)})</small></td>
+                      <td>${escapeHtml(payloadParam)}</td>
+                      <td class="is-family-code is-size-7">${escapeHtml(startUtc)}</td>
+                      <td class="is-family-code is-size-7">${escapeHtml(endUtc)}</td>
+                      <td><span class="tag is-white has-text-weight-bold has-text-link">${parseFloat(mbVal).toLocaleString()} MB</span></td>
+                    </tr>`;
+                }).join('');
+              } else {
+                tableBody.innerHTML = '<tr><td colspan="6" class="has-text-centered has-text-grey">No contact windows available for this scenario.</td></tr>';
+              }
             }
           } catch (e) { console.error('Error PE:', e); }
 
           try {
-            let taskItems = prompts.tasks || (Array.isArray(prompts) ? prompts : Object.values(prompts));
-            taskItems = taskItems.filter(t => t && (t.task_id || t.prompt_sent));
+            const rawTasks = Array.isArray(prompts.tasks)
+              ? prompts.tasks
+              : (Array.isArray(prompts) ? prompts : Object.values(prompts || {}));
+            currentPromptTasks = rawTasks.filter(t => t && typeof t === 'object' && (t.task_id || t.prompt_sent || t.generated_output));
 
-            if (taskItems.length > 0) {
-              const randomTask = taskItems[Math.floor(Math.random() * taskItems.length)];
-              const gt = randomTask.ground_truth || {};
-              
-              document.getElementById('json-prompt').textContent = JSON.stringify({
-                task_id: randomTask.task_id || "TASK_GEN_001",
-                expected_sensor: gt.expected_sensor || "TIR",
-                expected_priority: gt.expected_priority || "low",
-                expected_temporal_day: gt.expected_day || "tomorrow",
-                expected_temporal_hour: gt.expected_hour || "afternoon window"
-              }, null, 2);
-              
-              document.getElementById('nl-request').textContent = `"${randomTask.generated_output || randomTask.response || 'No request string found.'}"`;
+            const summaryEl = document.getElementById('rg-scenario-summary');
+            const m = prompts && prompts.scenario_metrics;
+            if (summaryEl) {
+              if (m) {
+                const pct = (val) => typeof val === 'number' ? `${(val * 100).toFixed(1)}%` : 'N/A';
+                const n = m.total_tasks_evaluated ?? currentPromptTasks.length;
+                summaryEl.textContent =
+                  `Scenario Overall Accuracy (${n} tasks): ` +
+                  `Sensor ${pct(m.global_sensor_accuracy)} (${m.successful_sensor_matches ?? 0}/${n}) | ` +
+                  `Priority ${pct(m.global_priority_accuracy)} (${m.successful_priority_matches ?? 0}/${n}) | ` +
+                  `Day ${pct(m.global_day_accuracy)} (${m.successful_day_matches ?? 0}/${n}) | ` +
+                  `Hour ${pct(m.global_hour_accuracy)} (${m.successful_hour_matches ?? 0}/${n})`;
+              } else {
+                summaryEl.textContent = '';
+              }
+            }
 
-              const applyTag = (id, match) => {
-                const el = document.getElementById(id);
-                if (!el) return;
-                el.textContent = (match === true || match === "true") ? "VALID" : "INVALID";
-                el.className = (match === true || match === "true") ? "tag is-success is-light font-weight-bold" : "tag is-danger is-light font-weight-bold";
-              };
-
-              const v = randomTask.validation || {};
-              applyTag('match-sensor', v.sensor_match);
-              applyTag('match-priority', v.priority_match);
-              applyTag('match-day', v.day_match);
-              applyTag('match-hour', v.hour_match);
+            const taskSelector = document.getElementById('rg-task-selector');
+            if (taskSelector) {
+              if (currentPromptTasks.length > 0) {
+                taskSelector.innerHTML = currentPromptTasks.map((t, idx) => {
+                  const gt = t.ground_truth || {};
+                  const taskMeta = taskById.get(String(t.task_id));
+                  const regionText = taskMeta && taskMeta.region_tag ? ` — ${formatRegion(taskMeta.region_tag)}` : '';
+                  const sensorText = gt.expected_sensor ? ` (${gt.expected_sensor})` : '';
+                  return `<option value="${idx}">${escapeHtml((t.task_id || `Task ${idx + 1}`) + regionText + sensorText)}</option>`;
+                }).join('');
+                taskSelector.disabled = false;
+                taskSelector.value = '0';
+                renderPromptTask(0);
+              } else {
+                taskSelector.innerHTML = '<option value="">No tasks available</option>';
+                taskSelector.disabled = true;
+                renderPromptTask(-1);
+              }
             }
           } catch (e) { console.error('Error RG:', e); }
-
-          try {
-            const carouselContainer = document.getElementById('video-carousel');
-            carouselContainer.innerHTML = '';
-
-            fetch(`${videoPath}metadata.json`)
-              .then(res => {
-                if (!res.ok) throw new Error('metadata.json not found for this scenario.');
-                return res.json();
-              })
-              .then(meta => {
-                const videoKeys = Object.keys(meta);
-
-                if (videoKeys.length === 0) {
-                  carouselContainer.innerHTML = '<p class="has-text-centered has-text-muted">No videos available for this scenario.</p>';
-                  return;
-                }
-
-                videoKeys.forEach(id => {
-                  const videoData = meta[id];
-                  const name = videoData.name || `Satellite ${id}`;
-                  const description = videoData.description || (typeof videoData === 'string' ? videoData : 'Communication and Task Windows');
-
-                  carouselContainer.innerHTML += `
-                    <div class="item-slide px-2">
-                      <video controls autoplay muted loop playsinline class="video-preview-node" style="width:100%; border-radius:6px; box-shadow:0 4px 10px rgba(0,0,0,0.15);">
-                        <source src="${videoPath}${id}.mp4" type="video/mp4">
-                      </video>
-                      <p class="is-size-7 has-text-centered mt-2 pb-5"><strong>${name} (NORAD: ${id})</strong> — ${description}</p>
-                    </div>`;
-                });
-
-                if (typeof bulmaCarousel !== 'undefined') {
-                  bulmaCarousel.attach('#video-carousel', {
-                    slidesToScroll: 1, 
-                    slidesToShow: 1, 
-                    loop: true, 
-                    autoplay: false, 
-                    navigation: true, 
-                    pagination: true
-                  });
-                }
-              })
-              .catch(err => {
-                console.warn("Error loading videos:", err);
-                carouselContainer.innerHTML = '<p class="has-text-centered has-text-muted">Error loading visualization videos.</p>';
-              });
-
-          } catch(e) { console.warn('Carousel error:', e); }
-
+        })
+        .catch(err => {
+          if (token !== activeLoadToken) return;
+          console.error('Error loading scenario data:', err);
+          const satBody = document.getElementById('dc-satellites-body');
+          const gsListEl = document.getElementById('dc-gs-list');
+          const tasksBody = document.getElementById('dc-tasks-body');
+          const peBody = document.getElementById('pe-table-body');
+          if (satBody) satBody.innerHTML = '<tr><td colspan="4" class="has-text-centered has-text-danger">Failed to load satellite data.</td></tr>';
+          if (gsListEl) gsListEl.innerHTML = '<li class="has-text-danger">Failed to load ground stations.</li>';
+          if (tasksBody) tasksBody.innerHTML = '<tr><td colspan="4" class="has-text-centered has-text-danger">Failed to load scenario tasks.</td></tr>';
+          if (peBody) peBody.innerHTML = '<tr><td colspan="6" class="has-text-centered has-text-danger">Failed to load physics passes.</td></tr>';
+          currentPromptTasks = [];
+          renderPromptTask(-1);
         });
+
+      if (carouselMount) {
+        fetchJsonStrict(`${videoPath}metadata.json`)
+          .then(meta => {
+            if (token !== activeLoadToken) return;
+            const videoKeys = Object.keys(meta || {});
+
+            if (videoKeys.length === 0) {
+              carouselMount.innerHTML = '<p class="has-text-centered has-text-grey">No videos available for this scenario.</p>';
+              return;
+            }
+
+            const slidesHtml = videoKeys.map(id => {
+              const videoData = meta[id];
+              const escapedId = String(id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+              let name = `Satellite ${id}`;
+              let description = 'Communication and Task Windows';
+
+              if (typeof videoData === 'string') {
+                const stripped = videoData.replace(new RegExp(`\\s*[—–-]\\s*${escapedId}\\s*$`), '').trim();
+                if (stripped) name = stripped;
+              } else if (videoData && typeof videoData === 'object') {
+                if (videoData.name) name = videoData.name;
+                if (videoData.description) description = videoData.description;
+              }
+
+              return `
+                <div class="item-slide px-2">
+                  <video controls muted loop playsinline preload="metadata" class="video-preview-node" style="width:100%; border-radius:6px; box-shadow:0 4px 10px rgba(0,0,0,0.15);">
+                    <source src="${escapeHtml(videoPath + id)}.mp4" type="video/mp4">
+                  </video>
+                  <p class="is-size-7 has-text-centered mt-2 pb-5"><strong>${escapeHtml(name)} (NORAD: ${escapeHtml(id)})</strong> — ${escapeHtml(description)}</p>
+                </div>`;
+            }).join('');
+
+            carouselMount.innerHTML = `<div id="video-carousel" class="carousel results-carousel">${slidesHtml}</div>`;
+
+            if (typeof bulmaCarousel !== 'undefined') {
+              bulmaCarousel.attach('#video-carousel', {
+                slidesToScroll: 1,
+                slidesToShow: 1,
+                loop: true,
+                autoplay: false,
+                navigation: true,
+                pagination: true
+              });
+            }
+          })
+          .catch(err => {
+            if (token !== activeLoadToken) return;
+            console.warn('Error loading videos:', err);
+            carouselMount.innerHTML = '<p class="has-text-centered has-text-grey">Error loading visualization videos.</p>';
+          });
+      }
     }
 
     document.addEventListener('DOMContentLoaded', () => loadDataset('scenario1'));
